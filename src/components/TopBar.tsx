@@ -77,7 +77,7 @@ export default function TopBar() {
         </button>
 
         {/* Profile chip */}
-        <div className="flex items-center gap-2.5 rounded-xl border border-border bg-bg py-1 pl-1.5 pr-3">
+        <div className="flex items-center gap-2.5 rounded-xl border border-border bg-bg p-1 md:py-1 md:pl-1.5 md:pr-3">
           <div className="relative h-7 w-7 overflow-hidden rounded-lg">
             <Image
               src={TEAM_MEMBERS[0].avatar}
